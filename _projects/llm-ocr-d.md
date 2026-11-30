@@ -2,6 +2,7 @@
 layout: page
 title: LLM-OCR-D
 description: Making historical documents searchable and research-ready with generative language models.
+img: assets/img/book.png
 importance: 0
 category: work
 ---
