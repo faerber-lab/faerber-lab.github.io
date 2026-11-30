@@ -35,6 +35,7 @@ Student outcomes are listed **[here](/student-outcomes/)**. How we work is descr
 
 Each semester page contains the concrete course list and links to course pages:
 
+- **[Winter Semester 2026/2027](/teaching/winter-semester-2026-27/)**
 - **[Summer Semester 2026](/teaching/summer-semester-2026/)**  
 - **[Winter Semester 2025/2026](/teaching/winter-semester-2025-26/)** 
 - **[Summer Semester 2025](/teaching/summer-semester-2025/)**  
