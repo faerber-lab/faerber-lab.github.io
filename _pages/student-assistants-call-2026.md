@@ -2,7 +2,7 @@
 layout: page
 title: Student Research Assistants
 permalink: /vacancies/student-research-assistants/
-description: LLMs, Knowledge Graphs and Information Retrieval (SHK/WHK)
+description: Call for HiWis on LLMs, Knowledge Graphs and Information Retrieval
 nav: false
 search: true
 og_image: /assets/press/Michael_Faerber_2024_700p.jpg
