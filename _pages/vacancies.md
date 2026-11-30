@@ -15,6 +15,19 @@ og_image: /assets/press/Michael_Faerber_2024_700p.jpg
   Please see our <a href="/research_stays/"><strong>research stays page</strong></a> for funding options and application details.
 </div>
 
+## Student Research Assistants (SHK/WHK)
+
+The **Faerber Lab at TU Dresden and ScaDS.AI Dresden/Leipzig** is hiring student research assistants in **LLMs, Knowledge Graphs and Information Retrieval**.
+
+- **Working time:** approximately 10 hours per week
+- **Duration:** up to 12 months
+- **Location:** Dresden
+- **Application deadline:** December 9, 2026, at 12:00 noon CET
+
+Please see the **[full announcement and application instructions]({{ '/vacancies/student-research-assistants/' | relative_url }})**.
+
+---
+
 <h4 style="border-left: 4px solid #2a6592; padding-left: 12px; color: #2a6592; font-weight: 600;">
   Open Postdoc Positions
 </h4>
