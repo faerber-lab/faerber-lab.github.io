@@ -165,7 +165,7 @@ ninja.data = [{
           },
         },{id: "nav-contact",
           title: "contact",
-          description: "Contact information and ways to get in touch.",
+          description: "Contact details for research inquiries, appointments and visits.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/contact/";
