@@ -16,7 +16,7 @@ You will implement methods and baselines, run experiments, analyse results and c
 
 ## What we expect
 
-- Current enrolment in a Bachelor's, Master's, Diplom or equivalent degree programme.
+- **Current enrolment at a university or university of applied sciences in Germany**, in a Bachelor's, Master's, Diplom or equivalent degree programme. Students enrolled at **TU Dresden are preferred**.
 - Solid Python skills and practical experience with an ML, retrieval or related data-analysis project.
 - An understanding of baselines, development/test splits and evaluation metrics.
 - The ability to read research papers and explain your results in English.
@@ -34,6 +34,8 @@ Experience with NLP, PyTorch, Hugging Face or knowledge graphs is very useful. E
 
 Working hours can be coordinated with your studies.
 
+**Eligibility:** These positions are open only to students currently enrolled at a university or university of applied sciences in Germany.
+
 ## How to apply
 
 Send your application **only to [faerber.office@tu-dresden.de](mailto:faerber.office@tu-dresden.de?subject=SHK%2FWHK%20AI%20Research)** by **December 9, 2026, at 12:00 noon CET**. Later applications will not be considered.
@@ -46,7 +48,7 @@ Submit **exactly one searchable PDF, without password protection, maximum 10 MB*
 
 ### 1. Short CV and availability: maximum two pages
 
-Include your name, email, degree programme, completed degrees, relevant experience, earliest start date and how long you would be available. State whether you can work ten hours per week. Include relevant publications, if any.
+Include your name, email, **the university in Germany where you are currently enrolled**, degree programme, completed degrees, relevant experience, earliest start date and how long you would be available. State whether you can work ten hours per week. Include relevant publications, if any.
 
 ### 2. One project you have worked on: maximum one page
 
@@ -77,6 +79,7 @@ If a required transcript is not yet available, include a brief explanation in Se
 
 Check that:
 
+- You are currently enrolled at a university or university of applied sciences in Germany and have named it in your CV.
 - Your email has the subject **SHK/WHK AI Research**.
 - You have attached **exactly one PDF**, containing all four sections in order.
 - Sections 1–3 occupy **no more than four pages in total**.
