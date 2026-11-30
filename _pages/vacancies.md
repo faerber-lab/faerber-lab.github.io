@@ -13,18 +13,29 @@ og_image: /assets/press/Michael_Faerber_2024_700p.jpg
   <strong>Visiting researchers welcome.</strong>
   Interested in spending a few months in our group (e.g., 3–12 months)?
   Please see our <a href="/research_stays/"><strong>research stays page</strong></a> for funding options and application details.
+  We only consider applicants who have submitted work to a CORE A/A* conference or have substantial research experience directly aligned with the team's core topics.
+  We receive a high volume of applications and cannot respond to every enquiry. Please refrain from follow-up enquiries.
 </div>
 
-## Student Research Assistants (SHK/WHK)
+<h4 style="border-left: 4px solid #2a6592; padding-left: 12px; color: #2a6592; font-weight: 600;">
+  Open Student Research Assistant Positions
+</h4>
 
-The **Faerber Lab at TU Dresden and ScaDS.AI Dresden/Leipzig** is hiring student research assistants in **LLMs, Knowledge Graphs and Information Retrieval**.
+We are hiring student research assistants (SHK/WHK) in **Large Language Models (LLMs)**, **Knowledge Graphs**, and **Information Retrieval** at the Faerber Lab, TU Dresden / ScaDS.AI Dresden/Leipzig.
 
-- **Working time:** approximately 10 hours per week
-- **Duration:** up to 12 months
-- **Location:** Dresden
-- **Application deadline:** December 9, 2026, at 12:00 noon CET
+**Applicants must currently be enrolled at a university or university of applied sciences in Germany. Students enrolled at TU Dresden are preferred.**
 
-Please see the **[full announcement and application instructions]({{ '/vacancies/student-research-assistants/' | relative_url }})**.
+<ul>
+  <li><a href="{{ '/vacancies/student-research-assistants/' | relative_url }}" style="color:#2a6592; font-weight:bold;">Student Research Assistants (SHK/WHK)</a></li>
+</ul>
+
+**Working time:** approximately 10 hours per week  
+**Contract duration:** 12 months  
+**Location:** Dresden  
+**Start date:** As soon as possible, allowing at least six weeks for the appointment process  
+**Application deadline:** December 9, 2026, at 12:00 noon CET
+
+**How to apply:** Please follow the instructions on the call page. Submit one PDF containing your CV, project description, code sample, and transcripts.
 
 ---
 
@@ -64,11 +75,11 @@ While we do not always have a publicly advertised PhD position, strong **candida
 
 3. **EU-Funded PhD Positions (e.g., MSCA Doctoral Networks):** Many PhD positions in Europe are funded through collaborative EU projects, such as **Marie Skłodowska-Curie Doctoral Networks**, and are advertised internationally via platforms like [EURAXESS](https://euraxess.ec.europa.eu/jobs). These positions are often fully funded and embedded in international research and training networks.
 
-4. **Joint PhD Supervision with International Partners:** There are also funding opportunities for doctoral projects jointly supervised with partner universities abroad. One relevant example is the [EUTOPIA PhD Co-tutelle Call](https://eutopia-university.eu/english-version/opportunities/research/co-tutelle-call), which supports funded PhD projects across EUTOPIA universities. If this route is of interest, please feel free to contact me directly — I may be able to help identify a suitable *second supervisor* at one of our partner institutions (e.g., for topics such as *multimodal LLMs* and *knowledge graphs*).
+4. **Joint PhD Supervision with International Partners:** There are also funding opportunities for doctoral projects jointly supervised with partner universities abroad. One relevant example is the [EUTOPIA PhD Co-tutelle Call](https://eutopia-university.eu/english-version/opportunities/research/co-tutelle-call), which supports funded PhD projects across EUTOPIA universities. If this route is of interest, please feel free to contact me directly. I may be able to help identify a suitable *second supervisor* at one of our partner institutions (e.g., for topics such as *multimodal LLMs* and *knowledge graphs*).
 
 5. **German Doctoral Scholarships:** A good starting point is [StipendiumPlus](https://stipendiumplus.de/), which provides an overview of the major scholarship foundations supporting PhD candidates in Germany.
 
-6. **Proposal-Driven Funding:** If you already have a rough idea for your PhD topic — or if you are strongly interested in the group's research areas — please [contact me](/contact/). In some cases, a doctoral project can be developed jointly and funded through external proposals (e.g., DFG or foundations). Please keep in mind that the review process can take **6–9 months**, so early contact is recommended.
+6. **Proposal-Driven Funding:** If you already have a rough idea for your PhD topic, or if you are strongly interested in the group's research areas, please [contact me](/contact/). In some cases, a doctoral project can be developed jointly and funded through external proposals (e.g., DFG or foundations). Please keep in mind that the review process can take **6–9 months**, so early contact is recommended.
 
 *How to get in touch:*  
 If you are interested in pursuing a PhD with our group, please send a short email including your *CV*, *transcript of records*, a *brief description of your research interests*, and, optionally, a *short research idea* related to our topics.
@@ -87,9 +98,9 @@ For current calls regarding student theses and general information on supervisio
   Research Stays
 </h4>
 
-We also welcome researchers at all career stages — from Master's and PhD students to postdocs and established scientists/professors — for funded research stays in our group. Depending on the funding scheme, these stays can range from short-term visits to longer appointments of up to 1–2 years.
+We also welcome researchers at all career stages, from Master's and PhD students to postdocs and established scientists/professors, for funded research stays in our group. Depending on the funding scheme, these stays can range from short-term visits to longer appointments of up to 1–2 years.
 
-➡ For detailed information on suitable funding opportunities and how to apply, please visit our **[research stays page](/research_stays/)**.
+For detailed information on suitable funding opportunities and how to apply, please visit our **[research stays page](/research_stays/)**.
 
 We look forward to welcoming you to our lab!
 
