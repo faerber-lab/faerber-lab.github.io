@@ -9,7 +9,7 @@ summary:
 
 projects:
   # --- Current group projects (TU Dresden / ScaDS.AI) ---
-    - id: llm-ocr-d
+  - id: llm-ocr-d
     title: "LLM-OCR-D: Adaptive Full-Text Transformation of Historical Collections"
     funder: "DFG"
     role: "Project lead (TU Dresden)"
