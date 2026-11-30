@@ -389,6 +389,11 @@ ninja.data = [{
           description: "AI-based Translation of Websites Into Plain / Easy Language",
           section: "Projects",handler: () => {
               window.location.href = "/projects/klartext/";
+            },},{id: "projects-llm-ocr-d",
+          title: 'LLM-OCR-D',
+          description: "Adaptive full-text transformation of historical collections with generative language models.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/llm-ocr-d/";
             },},{id: "projects-llm4edu",
           title: 'LLM4Edu',
           description: "Learning Large Language Models on Graphs for Education",
