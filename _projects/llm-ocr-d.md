@@ -1,21 +1,26 @@
 ---
 layout: page
 title: LLM-OCR-D
-description: Adaptive full-text transformation of historical collections with generative language models.
+description: Making historical documents searchable and research-ready with generative language models.
 importance: 0
 category: work
 ---
 
-Historical document collections contain valuable knowledge, but scanned pages alone are difficult to search and analyze. Diverse layouts, historical spelling and varying print quality make reliable automatic text recognition challenging.
+Historical books are increasingly available as digital scans. Yet a scanned page is not the same as usable research data: recognition errors, complex layouts and historical spelling can make its contents difficult to search and analyze.
 
-**LLM-OCR-D** develops a robust and scalable approach to transforming historical document scans into searchable, machine-readable text. Together with **SLUB Dresden**, we combine tools from the OCR-D ecosystem with generative language models and high-performance computing at ScaDS.AI.
+**LLM-OCR-D investigates how generative language models can turn these scans into reliable, searchable and research-ready text.** Together with **SLUB Dresden**, we combine the OCR-D ecosystem with language models and high-performance computing at ScaDS.AI.
 
-## Research focus
+## Can language models make historical documents more accessible?
 
-- **Adaptive OCR workflows:** Select and refine processing workflows based on document characteristics and the quality of intermediate results.
-- **Quality assessment and correction:** Use large language models to assess OCR output and correct recognition errors.
-- **Text enrichment:** Add normalized spelling variants and named entities to support scholarly analysis.
-- **Multimodal document understanding:** Investigate whether models that read scans directly can improve on multi-stage OCR pipelines.
+A central question is when to improve an existing OCR pipeline — and when a multimodal model that reads the page directly offers a better solution. We investigate both approaches, with an emphasis on quality assessment and processing heterogeneous collections at scale.
+
+Our research addresses three challenges:
+
+- **Choose the right workflow for each document.** Adapt OCR processing to the characteristics of the scanned material and refine it using quality estimates.
+- **Improve text without changing its meaning.** Assess recognition quality and investigate language models for correcting OCR errors.
+- **Prepare historical text for research.** Enrich transcriptions with normalized spelling variants and named entities to support search and analysis.
+
+The goal is a robust, scalable workflow that makes historical collections more accessible for digital humanities research.
 
 ## Project information
 
@@ -23,7 +28,7 @@ Historical document collections contain valuable knowledge, but scanned pages al
 - **Funding:** Deutsche Forschungsgemeinschaft (DFG)
 - **Project number:** 579033065
 - **Funding start:** 2026
-- **Institutions:** TU Dresden/ScaDS.AI and SLUB Dresden
+- **Institutions:** TU Dresden / ScaDS.AI and SLUB Dresden
 - **Project leads:** Prof. Michael Färber and Katrin Stump
 
 [DFG project record](https://gepris.dfg.de/gepris/projekt/579033065)
