@@ -9,6 +9,15 @@ summary:
 
 projects:
   # --- Current group projects (TU Dresden / ScaDS.AI) ---
+    - id: llm-ocr-d
+    title: "LLM-OCR-D: Adaptive Full-Text Transformation of Historical Collections"
+    funder: "DFG"
+    role: "Project lead (TU Dresden)"
+    grant_id: "579033065"
+    partners:
+      - "SLUB Dresden"
+    url: "/projects/llm-ocr-d/"
+    
   - id: aicom
     title: "AICOM: Corporate Knowledge Graph Assistant for Evidence-Grounded Enterprise Communication"
     funder: "SAB"
