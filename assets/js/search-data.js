@@ -391,7 +391,7 @@ ninja.data = [{
               window.location.href = "/projects/klartext/";
             },},{id: "projects-llm-ocr-d",
           title: 'LLM-OCR-D',
-          description: "Adaptive full-text transformation of historical collections with generative language models.",
+          description: "Making historical documents searchable and research-ready with generative language models.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/llm-ocr-d/";
             },},{id: "projects-llm4edu",
