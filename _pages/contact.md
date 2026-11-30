@@ -2,35 +2,42 @@
 layout: page
 title: contact
 permalink: /contact/
-description: Contact information and ways to get in touch.
+description: Contact details for research inquiries, appointments and visits.
 nav: true
 nav_order: 6
 search: true
 og_image: /assets/press/Michael_Faerber_2024_700p.jpg
 ---
 
-**Prof. Dr.-Ing. Michael Färber**<br />
-Head of the Cognitive AI Unit of ScaDS.AI<br />
-Full Professor for Scalable Software Architectures for Data Analytics<br />
+**Prof. Dr.-Ing. Michael Färber**  
+Head of the Cognitive AI Unit at ScaDS.AI  
+Full Professor for Scalable Software Architectures for Data Analytics  
 ScaDS.AI Dresden / TU Dresden
 
-- 📧 **Email:** [michael.faerber@tu-dresden.de](mailto:michael.faerber@tu-dresden.de)  
-- 🗓️ **Meetings:** by appointment. You are also welcome to contact me by phone.
-- 📰 **Media/press inquiries:** very welcome — see **[/media/](/media/)** for topics and interview logistics.
-- 🎤 **Talks / invited presentations:** **[/talks/](/talks/)**
-- ☎️ **Phone (general inquiries):** +49 (0)351 463 40900 (Secretary: **Angèle Helies** — English / German / French)  
-- ☎️ **Phone (direct):** +49 (0)351 463-38743  
-- 🏢 **Office:**  
-  ScaDS.AI  
-  Room 733 (**7th floor**)  
-  Strehlener Straße 14  
-  01069 Dresden, Germany  
-  [📍 View on Google Maps](https://maps.app.goo.gl/uFTw5hc9hp35bbWf6)
+## Get in touch
 
-_Note for visitors:_ Access to the 7th floor is restricted. If the door is locked, please use the telephone at the entrance to ring the secretary (*preferred*) or me (phone numbers are posted next to the telephone).
+- **Appointments, visits and administrative matters:** Please contact **Corinna Sprotowsky**, my personal assistant, at [faerber.office@tu-dresden.de](mailto:faerber.office@tu-dresden.de). You can write in **English or German**.
+- **Research questions and collaboration:** Please email me at [michael.faerber@tu-dresden.de](mailto:michael.faerber@tu-dresden.de).
+- **Meetings:** By appointment. If you email me to arrange a meeting, feel free to cc [faerber.office@tu-dresden.de](mailto:faerber.office@tu-dresden.de) so Corinna can help coordinate.
+- **Media inquiries and speaking invitations:** Please email me directly. See [media and interview topics](/media/) and [previous talks](/talks/) for background.
+- **My direct phone:** +49 (0)351 463-38743.
 
-Quick answers: **[/faq/](/faq/)**.
+## Visiting us
 
-Collaboration / industry / public-sector: **[/collaborate/](/collaborate/)**.
+ScaDS.AI  
+Strehlener Straße 14  
+01069 Dresden, Germany  
+**Room 733, 7th floor**
+
+[📍 View location on Google Maps](https://maps.app.goo.gl/uFTw5hc9hp35bbWf6)
+
+*Note for visitors:* Access to the 7th floor is restricted. If the door is locked, please use the telephone at the entrance to ring the secretary's office (preferred) or me. Phone numbers are posted next to the telephone.
+
+## Further information
+
+- [Open positions and how to apply](/vacancies/)
+- [Student thesis topics and supervision](/student_thesis/)
+- [Research, industry and public-sector collaborations](/collaborate/)
+- [Frequently asked questions](/faq/)
 
 <img src="{{ site.baseurl }}/assets/img/Dresden.jpg" alt="Dresdner Frauenkirche" loading="lazy" style="max-width: 100%; height: auto; border-radius: 8px; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); margin-bottom: 20px;">
